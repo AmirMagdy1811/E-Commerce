@@ -8,7 +8,7 @@ namespace E_Commerce.Controllers
 {
     [Route("[controller]")]
     [ApiController]
-    public class AuthControler(IAuthService authService , IOptions<JwtOptions> jwtPptions ) : ControllerBase
+    public class AuthController(IAuthService authService , IOptions<JwtOptions> jwtPptions ) : ControllerBase
     {
         private readonly IAuthService _authService = authService;
         private readonly JwtOptions _JwtPptions = jwtPptions.Value;

@@ -24,7 +24,7 @@ namespace E_Commerce.Migrations
             migrationBuilder.InsertData(
                 table: "AspNetUsers",
                 columns: new[] { "Id", "AccessFailedCount", "ConcurrencyStamp", "Email", "EmailConfirmed", "LockoutEnabled", "LockoutEnd", "NormalizedEmail", "NormalizedUserName", "PasswordHash", "PhoneNumber", "PhoneNumberConfirmed", "SecurityStamp", "TwoFactorEnabled", "UserName" },
-                values: new object[] { "01a039bc-64d1-7d7e-9e62-a5f35699af0b", 0, "01a039c3-9f23-7516-b602-a485348a75e4", "amirmagdy11995@gmail.com", true, false, null, "AMIRMAGDY11995@GMAIL.COM", "AMIRMAGDY11995@GMAIL.COM", "AQAAAAIAAYagAAAAEJ0k6elpGAuXLR3TJ0U0m8IAQ3V2qwTnss+UeB7a4S1RnbA91KmhyYDIjESF+Ywctg==", null, false, "C9063E0052434D5491619443BB2BDC3F", false, "Admin" });
+                values: new object[] { "01a039bc-64d1-7d7e-9e62-a5f35699af0b", 0, "01a039c3-9f23-7516-b602-a485348a75e4", "admin@example.com", true, false, null, "ADMIN@EXAMPLE.COM", "ADMIN@EXAMPLE.COM", "AQAAAAIAAYagAAAAEJ0k6elpGAuXLR3TJ0U0m8IAQ3V2qwTnss+UeB7a4S1RnbA91KmhyYDIjESF+Ywctg==", null, false, "C9063E0052434D5491619443BB2BDC3F", false, "Admin" });
 
             migrationBuilder.InsertData(
                 table: "AspNetRoleClaims",

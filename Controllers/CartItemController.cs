@@ -17,6 +17,7 @@ namespace E_Commerce.Controllers
 
         [HttpGet("")]
         
+        [Authorize(Roles = DefaultRoles.Admin)]
         public async Task<IActionResult> GetAllAsync(CancellationToken cancellationToken)
         {
             var result= await _cartItemsService.GetAllAsync(cancellationToken);
@@ -24,6 +25,7 @@ namespace E_Commerce.Controllers
         }
 
         [HttpGet("{id}")]
+        [Authorize(Roles = DefaultRoles.Admin)]
         public async Task<IActionResult> GetAsync([FromRoute] int id ,CancellationToken cancellationToken)
         {
             var result = await _cartItemsService.GetAsync(id,cancellationToken);

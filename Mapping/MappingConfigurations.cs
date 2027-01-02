@@ -1,6 +1,6 @@
 ﻿using Mapster;
 
-namespace E_Commerce.Mappping
+namespace E_Commerce.Mapping
 {
     public class MappingConfigurations : IRegister
     {

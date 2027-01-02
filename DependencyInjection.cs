@@ -18,7 +18,7 @@ using System.Text;
 
 namespace E_Commerce
 {
-    public static  class DependancyInjection
+    public static  class DependencyInjection
     {
         public static IServiceCollection AddDependencies ( this IServiceCollection services , IConfiguration configuration)
         {
@@ -51,7 +51,7 @@ namespace E_Commerce
             services.AddScoped<ICategoryRepository , CategoryRepository>();
             services.AddScoped<IProductRepository, ProductRepository>();
             services.AddScoped<IOrderRepository, OrderRepository>();
-            services.AddScoped<IOrdersService, OrdersServic>();
+            services.AddScoped<IOrdersService, OrdersService>();
             services.AddScoped<ICartItemsRepository, CartItemsRepository>();
             services.AddScoped<ICartItemsService, CartItemsService>();
             services.AddScoped<IAuthService, AuthService>();

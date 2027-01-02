@@ -11,7 +11,7 @@ using System.Security.Cryptography;
 
 namespace E_Commerce.Services
 {
-    public class OrdersServic(
+    public class OrdersService(
         IOrderRepository orderRepository,
         UserManager<Users> userManager,
         IEmailService emailService) : IOrdersService

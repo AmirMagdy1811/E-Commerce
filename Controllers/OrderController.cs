@@ -18,6 +18,7 @@ namespace E_Commerce.Controllers
 
         [HttpGet("")]
 
+        [Authorize(Roles = DefaultRoles.Admin)]
         public async Task<IActionResult> GetAllAsync(CancellationToken cancellationToken)
         {
             var orders = await _ordersService.GetAllAsync(cancellationToken);
@@ -25,6 +26,7 @@ namespace E_Commerce.Controllers
         }
 
         [HttpGet("{id}")]
+        [Authorize(Roles = DefaultRoles.Admin)]
         public async Task<IActionResult> GetAsync([FromRoute] int id , CancellationToken cancellationToken)
         {
             var order = await _ordersService.GetAsync(id, cancellationToken);
@@ -60,6 +62,7 @@ namespace E_Commerce.Controllers
     
 
         [HttpPut("{id}")]
+        [Authorize(Roles = DefaultRoles.Admin)]
         public async Task<IActionResult> UpdateAsync([FromRoute] int id, [FromBody] OrderRequest request, CancellationToken cancellationToken)
         {
             var result = await _ordersService.UpdateAsync(id, request, cancellationToken);
